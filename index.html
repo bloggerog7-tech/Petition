@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  
+  
+  
+  <script>
+/* Password Protection Script by www.badman.xyz*/
+var password = '#FreeNnamdiKanuNow'
+password = prompt(
+  'SIGN PETITION: Welcome! Sign the Petition for Justice. Please press “OK” to submit yours now.',
+  '#FreeNnamdiKanuNow'
+);
+if (password != '#FreeNnamdiKanuNow') {
+  location.href = 'https://sdghsdghsdghsdsdd.blogspot.com';
+}
+</script>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Nnamdi Kanu Now - Justice For All</title>
+    <link rel="stylesheet" type="text/css" href="https://rewardarena.store/oriyomi.css">
+    <link rel="shortcut icon" type="image/png" href="https://rewardarena.store/img/NnamdiKanu.jpg" />
+    
+    <!-- Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Free Nnamdi Kanu Now - Justice Must Prevail" />
+    <meta property="og:description" content="Join thousands demanding justice and immediate release of Nnamdi Kanu. Stand for rule of law in Nigeria." />
+    <meta property="og:image" content="https://rewardarena.store/img/NnamdiKanu.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:updated_time" content="1440432930" />
+    
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+</head>
+<body>
+    
+    <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+        font-size: 32px;
+        font-weight: bold;
+        color: red;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        border: 2px solid #000;
+        border-radius: 25px;
+        font-size: 16px;
+        text-decoration: none;
+        color: #000;
+        font-weight: 600;
+    }
+
+    .menu-icon {
+        width: 25px;
+        height: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        cursor: pointer;
+        margin-left: 15px;
+    }
+
+    .menu-icon div {
+        height: 3px;
+        background-color: #000;
+        border-radius: 3px;
+    }
+
+    .right {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+</style>
+
+
+
+
+<div class="header">
+    <div class="logo">Justice.Org</div>
+
+    <div class="right">
+        <a href="#" class="btn">Start a petition</a>
+
+        <div class="menu-icon">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</div>
+    
+    
+    <!-- Header Banner -->
+    <div class="header-banner">
+        <img src="https://rewardarena.store/img/NnamdiKanu.jpg" alt="Free Nnamdi Kanu - Justice For All" class="banner-image">
+    </div>
+  
+    <!-- Urgent Marquee -->
+    <div class="urgent-alert">
+        <marquee behavior="scroll" direction="left">HELP SIGN THIS PETITION TO FREE NNAMDI KANU</marquee>
+    </div>
+  
+    <!-- Counter Section -->
+    <div class="counter-section">
+        <div class="counter-title">Till Today</div>
+        <div class="counter-number" id="countdowntimer">4548</div>
+        <div class="counter-text">People Have Signed This Petition to Free Nnamdi Kanu and Restore Justice in Nigeria</div>
+    </div>
+
+    <!-- Main Petition Container -->
+    <div class="post">
+        <!-- Introduction Step -->
+        <div id="intro">
+            <div class="visitor-counter">
+                <!-- Supercounters widget -->
+                <script type="text/javascript" src="//widget.supercounters.com/ssl/online_i.js"></script>
+                <script type="text/javascript">sc_online_i(1725286,"ffffff","ffffff");</script>
+            </div>
+            
+            <div class="flags-section">
+                🇦🇷 🇧🇷 🇨🇳 🇮🇳 🇮🇩 🇷🇺 🇸🇦 🇿🇦 🇹🇷 🇳🇬 🇰🇪 🇲🇿 🇹🇿 🇳🇬 🇿🇲 🇲🇼 🇿🇼 🇬🇭 🇺🇬 🇺🇸 🇬🇧 🇲🇾 🇦🇪
+            </div>
+
+            <p class="welcome">
+                <span class="highlight">Help Secure Justice and Freedom for Nnamdi Kanu</span> 
+                <br>Join the movement now and sign this petition 
+                <br><strong class="hashtag">#FreeNnamdiKanuNow</strong> 
+                <br><strong class="hashtag">#RuleOfLaw</strong>
+            </p>
+          
+            <button id="go" class="cta-button">Start Petition ➤</button>
+        </div>
+
+        <!-- Loading Step -->
+        <div id="loader">
+            <div class="loading-text">Please Wait ...</div>
+            <div class="spin"></div>
+            <div id="num">0%</div>
+        </div>
+
+        <!-- Name Input Step -->
+        <div id="info">
+            <p class="title">Enter Your Full Name:</p>
+            <div class="input-section">
+                <input type="text" placeholder="Enter your full name" id="name" name="fullname">
+                <button id="confirm" class="action-button">Sign Petition</button>
+            </div>
+            <p class="error-message">Please enter a valid name (minimum 4 characters)</p>
+        </div>
+
+        <!-- Verification Step -->
+        <div id="checking">
+            <p class="title">Please wait while we verify your signature...</p>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="fill" class="progress-fill"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span id="load" class="spinner">⏳</span>
+                    <span id="check" class="checkmark">✅</span>
+                    <span id="percentage">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Share Step -->
+        <div id="share">
+            <p class="success-message">Thank you so much <span id="getname" class="user-name"></span>!</p>
+            <p class="instruction">
+    Your signature has been successfully recorded!
+    <br>You can now proceed to submit your petition.
+    <br><br>
+    <span class="important">How to proceed:</span>
+</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <span class="step-text">Share with 15 friends and 5 groups on WhatsApp to spread awareness so others can also help sign it(Click on the "SHARE" icon below).</span>
+                </div>
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <span class="step-text">Complete verification to submit your petition and you will be redirected automatically to our "SUBMIT PETITION" page after the GREEN verification bar is filled. </span>
+                </div>
+            </div>
+
+            <button id="whatsapp" class="share-button">SHARE ON WHATSAPP</button>
+            
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="fill2" class="progress-fill"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span class="spinner">⏳</span>
+                    <span id="percentage2">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Step -->
+        <div id="claim">
+            <div class="success-icon">✅</div>
+            <p class="completion-title">Verification Complete!</p>
+            <p class="completion-text">
+                Thank you for your support in demanding justice for Nnamdi Kanu. 
+                Please click "SUBMIT PETITION" below to finalize your signature.
+            </p>
+            
+            <div class="action-buttons">
+                <a href="https://ey43.com/4/10077877" target="_blank" class="submit-btn">
+                    SUBMIT PETITION
+                </a>
+                <a href="https://ey43.com/4/10077877" target="_blank" class="cancel-btn">
+                    CANCEL PETITION
+                </a>
+            </div>
+        </div>
+
+        <!-- Social Proof Section -->
+        <div class="social-section">
+            <div class="social-stats">
+                <div class="reactions">
+                    <img class="reaction like" src="https://i.imgur.com/g6cV61A.png" alt="Like">
+                    <img class="reaction love" src="https://i.imgur.com/0UHB1f0.png" alt="Love">
+                    <img class="reaction care" src="https://i.imgur.com/sSMYbTT.png" alt="Care">
+                    <span id="likes">134K</span>
+                </div>
+                <span id="comments">23K comments</span>
+                <span class="dot">·</span>
+                <span id="shares">12K shares</span>
+            </div>
+            
+            <div class="social-actions">
+                <span class="social-action"><span class="icon">👍</span> <a class="like-btn">Like</a></span>
+                <span class="social-action"><span class="icon">💬</span> Comment</span>
+                <span class="social-action"><span class="icon">🔄</span> Share</span>
+            </div>
+
+            <!-- Comments -->
+            <div class="comments-container">
+                <div class="comment">
+                    <img src="https://i.imgur.com/xp1ER6K.jpg" alt="Jamiu Isiaq" class="comment-avatar">
+                    <div class="comment-content">
+                        <span class="comment-user">Jamiu Isiaq</span>
+                        <span class="comment-text">
+                            I just submitted my petition, please let us all sign to demand justice. #FreeNnamdiKanu 🙏❤️
+                        </span>
+                    </div>
+                    <div class="comment-actions">
+                        <span class="comment-time">1m</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action like-btn">Like</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action">Reply</span>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <img src="https://1.bp.blogspot.com/--d2BBdGugW8/XpdlXRvB-HI/AAAAAAAAAJ8/xcstaPQkWoszaizR_rkK2Nc5L7xN2o7WACLcBGAsYHQ/s1600/FB_IMG_15869726679037399.jpg" alt="Samuel Mark" class="comment-avatar">
+                    <div class="comment-content">
+                        <span class="comment-user">Samuel Mark</span>
+                        <span class="comment-text">
+                            Please Free Nnamdi Kanu and restore justice in Nigeria ❤️❤️❤️
+                        </span>
+                    </div>
+                    <div class="comment-actions">
+                        <span class="comment-time">2m</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action like-btn">Like</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action">Reply</span>
+                    </div>
+                </div>
+
+                <div class="comment reply">
+                    <img src="https://1.bp.blogspot.com/-UQW1DxDR9Ko/XpdlghF8wJI/AAAAAAAAAKU/EXuIMhMGNeED6BwLWbxkGgtBe3HL0RTTACLcBGAsYHQ/s1600/FB_IMG_15869730921979436.jpg" alt="James Olamiju" class="comment-avatar">
+                    <div class="comment-content">
+                        <span class="comment-user">James Olamiju</span>
+                        <span class="comment-text">
+                            May God bless your hearts 💕 We convey our deepest gratitude for your honorable stand
+                        </span>
+                    </div>
+                    <div class="comment-actions">
+                        <span class="comment-time">1m</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action like-btn">Like</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action">Reply</span>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhETuUnZKp3TrK9zDTqBtlN4ahx1RrCH6RqG14wW5J8CIBv6HYs7gQSvAiZBwn8NT3lXcz3h8jR87s1z_qZ2kzEoZ7HRnWzskSuqK5NOfKyiQByU3BgypGHXP-m9LlPyFh2FhIsUdN6cO1DnZb-GTtRMDQk8L75NDDUnEC4JxQ6OwsnAjbKVhhlNxrLyQ/s320/9F5D4C76-9CCB-45EB-BA73-73A125849593.jpeg" alt="Emmanuel Ayoola" class="comment-avatar">
+                    <div class="comment-content">
+                        <span class="comment-user">Emmanuel Ayoola</span>
+                        <span class="comment-text">
+                            I just signed this petition for justice, please let us all support this cause 🌷🌷🌷
+                        </span>
+                    </div>
+                    <div class="comment-actions">
+                        <span class="comment-time">4m</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action like-btn">Like</span>
+                        <span class="dot">·</span>
+                        <span class="comment-action">Reply</span>
+                    </div>
+                </div>
+
+                <div class="comment-input">
+                    <input type="text" placeholder="Write a comment..." class="comment-field">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Cookie functions
+        function set_Cookie(name, value) {
+            var Days = 30;
+            var exp = new Date();
+            exp.setTime(exp.getTime() + (Days * 20 * 1000));
+            document.cookie = name + "=" + escape(value) + ";expires=" + exp.toGMTString() + "; path=/;";
+        }
+
+        function get_Cookie(name) {
+            var arr, reg = new RegExp("(^| )" + name + "=([^;]*)(;|$)");
+            if (arr = document.cookie.match(reg)) {
+                return unescape(arr[2]);
+            }
+            return '';
+        }
+
+        // Counter animation
+        var timeleft = 4548;
+        var downloadTimer = setInterval(function() {
+            timeleft = timeleft + Math.floor(Math.random() * 600);
+            document.getElementById('countdowntimer').textContent = timeleft;
+            if (timeleft <= 0) clearInterval(downloadTimer);
+        }, 1000);
+
+        // Social stats animation
+        var time = 0;
+        window.setInterval(function() {
+            time = time + 1;
+            $(".comment-time").each(function(index) {
+                $(this).html((time + index + 1) + "m");
+            });
+        }, 60000);
+
+        var likes = 134, comments = 23, shares = 12;
+        window.setInterval(function() {
+            likes = likes + Math.floor(Math.random() * 3);
+            comments = comments + Math.floor(Math.random() * 2);
+            shares = shares + Math.floor(Math.random() * 2);
+            $("#likes").html(likes + "K");
+            $("#comments").html(comments + "K comments");
+            $("#shares").html(shares + "K shares");
+        }, 5000);
+
+        // Like functionality
+        $(".like-btn").click(function() {
+            if ($(this).hasClass("selected")) {
+                $(this).removeClass("selected");
+                $(this).html("Like");
+            } else {
+                $(this).addClass("selected");
+                $(this).html("Unlike");
+            }
+        });
+
+        // Petition flow
+        $("#go").click(function() {
+            $("#intro").fadeOut(300);
+            $("#loader").fadeIn(300);
+            var i = 0;
+            var interval = setInterval(function() {
+                $("#num").text(i + "%");
+                i += 1;
+                if (i >= 100) {
+                    clearInterval(interval);
+                    $("#loader").fadeOut(300);
+                    $("#info").fadeIn(300);
+                }
+            }, 30);
+        });
+
+        $("#confirm").click(function() {
+            if ($("#name").val().length < 4) {
+                $(".error-message").fadeIn(300);
+            } else {
+                var userName = $("#name").val();
+                localStorage.setItem("userName", userName); // SAVE USERNAME
+                
+                $("#info").fadeOut(300);
+                $("#checking").fadeIn(300);
+                var i = 0;
+                var interval = setInterval(function() {
+                    i += 1;
+                    $("#percentage").text(i + "%");
+                    $("#fill").css("width", i + "%");
+                    if (i == 50) {
+                        i = 49;
+                        setTimeout(function() { i = 50; }, 1000);
+                    }
+                    if (i >= 100) {
+                        clearInterval(interval);
+                        $("#load").fadeOut(0);
+                        $("#check").fadeIn(0);
+                        setTimeout(function() {
+                            $("#checking").fadeOut(300);
+                            $("#share").fadeIn(300);
+                            $("#getname").html(userName);
+                        }, 500);
+                    }
+                }, 30);
+            }
+        });
+
+        $(document).click(function() {
+            if ($("#name").is(":focus")) {
+                $(".error-message").fadeOut(300);
+            }
+        });
+
+        // WhatsApp sharing with progress - FIXED VERSION
+        var shareText = "*Help Us Free Nnamdi Kanu - Sign the Petition for Justice*%0A%0A*We are calling on all Nigerians and people of conscience worldwide to sign this petition demanding the immediate release of Nnamdi Kanu and respect for the rule of law in Nigeria*%0A%0ASIGN THE PETITION HERE👇👇%0Ahttps://awkl.xyz/Free-Nnamdi-Kanu-Now";
+
+        var finalUrl = "https://ey43.com/4/10077877";
+        var savedProgress = "petitionProgress";
+        var savedFinalShare = "finalShareDone";
+        var whatsappShareUrl = "whatsapp://send?text=" + shareText;
+
+        // Load saved progress AND username
+        var swidth = localStorage.getItem(savedProgress);
+        var finalShareCompleted = localStorage.getItem(savedFinalShare);
+        var savedName = localStorage.getItem("userName"); // LOAD SAVED USERNAME
+        
+        if (swidth !== null) {
+            var width = parseFloat(swidth);
+            $("#intro").fadeOut(0);
+            $("#share").fadeIn(0);
+            $("#fill2").css("width", width + "%");
+            $("#percentage2").text(Math.round(width) + "%");
+            
+            // RESTORE USERNAME IF EXISTS
+            if (savedName) {
+                $("#getname").html(savedName);
+            }
+            
+            // FIX: ALWAYS go back to share page on reload, even if at 100%
+            if (width >= 100 && finalShareCompleted === "true") {
+                localStorage.setItem(savedFinalShare, "false");
+            }
+        } else {
+            var width = 0;
+        }
+
+        $("#whatsapp").click(function() {
+            // Always open WhatsApp to share
+            window.location.href = whatsappShareUrl;
+            
+            // Check if this is the final share (100% reached)
+            var isFinalShare = false;
+            
+            if (width < 100) {
+                // Each share adds approximately 3.33% to reach 100% in exactly 30 shares
+                var increment = 3.33;
+                
+                // Add small random variation to make it feel more natural (±0.5%)
+                increment += (Math.random() - 0.5);
+                
+                width += increment;
+                
+                // Check if this share reaches or exceeds 100%
+                if (width >= 100) {
+                    width = 100;
+                    isFinalShare = true;
+                }
+                
+                // Show occasional motivational messages
+                if (width > 20 && width < 80 && Math.random() < 0.2) {
+                    setTimeout(function() {
+                        alert("Great! Keep sharing to reach more people! 🎯");
+                    }, 1000);
+                }
+            } else {
+                // If already at 100%, this is definitely the final share
+                isFinalShare = true;
+            }
+            
+            // Save progress
+            localStorage.setItem(savedProgress, width);
+            
+            // If this is the final share, mark it and show final page after delay
+            if (isFinalShare) {
+                localStorage.setItem(savedFinalShare, "true");
+                setTimeout(function() {
+                    $("#share").fadeOut(300);
+                    $("#claim").fadeIn(300);
+                }, 1500);
+            }
+            
+            // Update progress display
+            setTimeout(function() {
+                $("#fill2").css("width", width + "%");
+                $("#percentage2").text(Math.round(width) + "%");
+            }, 1000);
+        });
+
+        // Final submission
+        $("#claim .submit-btn").click(function() {
+            window.open(finalUrl, "_blank");
+        });
+    </script>
+</body>
+</html>
